@@ -1,0 +1,6 @@
+{
+  "name": "NOVA",
+  "description": "NOVA — современный мессенджер с мгновенными чатами, групповыми переписками, голосовыми и видеозвонками WebRTC, кристаллами активности, подарками и оформлением профиля.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

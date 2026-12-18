@@ -1,0 +1,36 @@
+{
+  "users": {
+    "wpXVU6HvxubRlImsa2JnJixRqgl1": {
+      "uid": "wpXVU6HvxubRlImsa2JnJixRqgl1",
+      "crystals": 5,
+      "totalActiveSeconds": 118,
+      "rewardedMilestones": 0,
+      "ownedBackgrounds": [
+        "default"
+      ],
+      "equippedBackground": "default",
+      "receivedGifts": [],
+      "sentGiftsCount": 0,
+      "ledger": [
+        {
+          "id": "dafbd012-d2d9-481d-897d-fff601c7d8bb",
+          "type": "welcome_bonus",
+          "amount": 5,
+          "description": "Приветственный бонус за регистрацию в NOVA",
+          "createdAt": 1797585686070
+        }
+      ],
+      "activeSessionId": "6561fa65-c935-4072-b870-65426ab89c60",
+      "lastHeartbeatAt": 0,
+      "ownedFonts": [
+        "default"
+      ],
+      "equippedFont": "default",
+      "receivedWelcomeBonus": true,
+      "ownedTextSkins": [
+        "default"
+      ],
+      "equippedTextSkin": "default"
+    }
+  }
+}
